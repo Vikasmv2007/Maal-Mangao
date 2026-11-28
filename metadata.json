@@ -1,0 +1,6 @@
+{
+  "name": "Maal Mangao",
+  "description": "Voice-first stock-notes agent for Indian kirana shops in Kannada, Hindi, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
