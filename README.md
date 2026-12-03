@@ -10,7 +10,6 @@ Speak naturally at the counter in **Kannada, Hindi, Hinglish, Kanglish, Marathi,
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=1F2933)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Gemini API](https://img.shields.io/badge/Google_Gemini-%40google%2Fgenai-D9480F?logo=googlegemini&logoColor=white)](https://ai.google.dev/)
 [![PWA Ready](https://img.shields.io/badge/PWA-Offline_Ready-2F9E44)](https://vite-plugin-pwa.netlify.app/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](#-contributing)
 
